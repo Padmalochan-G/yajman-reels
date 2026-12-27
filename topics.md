@@ -1,6 +1,6 @@
 # Fallback text posts (Threads and Facebook only)
 
-Rule: N = 7 topics, numbered 0 to 6. Today's topic number = (day of the year in Asia/Kolkata) mod 7.
+Rule: N = 7 topics, numbered 0 to 6. Today's topic number = (day of the year in Asia/Kolkata) mod 7. Each topic has a card image at cards/topic-N.png (use it as the picture, and the topic text as the caption).
 Example: 27 Dec = day 361, 361 mod 7 = 4, so topic 4. Post the text of that topic exactly as written. Do not add links, claims or prices.
 
 ## Topic 0: Poojari register
