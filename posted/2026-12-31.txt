@@ -1,0 +1,5 @@
+2026-12-31 posted (queue video video_voice.mp4)
+instagram: ok, media id 17936536077431932 (queue video, AI label on)
+facebook: ok, reel video id 4668766466735083, post id 1269913342875712_122138897001454553 (queue video)
+threads: ok, media id 17889631563627525 (queue video)
+youtube: failed, Windsor daily YouTube upload capacity used up (resets midnight Pacific)
