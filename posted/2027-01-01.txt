@@ -1,0 +1,5 @@
+queue video (video_voice.mp4) used
+instagram: ok 18321756895305040
+facebook reel: ok video 1013464878199418, post 1269913342875712_122139089673454553
+threads: ok 17981318699940435
+youtube: skipped (NO_YOUTUBE.txt)
