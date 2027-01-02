@@ -27,6 +27,8 @@ https://aistudio.google.com/generate-speech . Choose the voice with the Speaker 
 ## 4. Footage (Canva create-video)
 Engine h3max, 9:16, 15 s, 768p, blueprint id "generic", visual_direction.style "3d-render", 4 shots of 3.5-4 s that match the voice, audio mode "none". Main character as a reference image of kind "generate". Always ask for: no lettering, numbers, signs or logos; phones are plain dark slabs. One clip for a Yajman reel, two for a Dadi episode. After one or two clips Canva pauses for about 5 minutes and names the time: wait and go on. Download with curl from download_url. Look at a contact sheet (one frame a second) before using it: no brand marks, no odd hands, no wrong story.
 
+Gods: the picture must really show the right one (Saraswati has a veena and a swan; a clip for 8 January came with a Lakshmi-like figure and that scene was cut). If in doubt leave the god out.
+
 ## 5. Build
 Work folder with `full.wav` (24 kHz mono), the clips and `spec.json`, then `python3 tools/reel.py <folder>`. Examples: `specs/`.
 - `P`: [start, end, caption] per phrase from seg.py; `|` splits a long caption. Captions may mix English words.
@@ -36,6 +38,6 @@ Keep the printed speed factor between 0.7 and 1.5. Look at chk.png: captions rea
 
 ## 6. Queue
 Yajman folder: video_voice.mp4, caption.txt (Instagram), caption_facebook.txt, caption_threads.txt (under 500 characters), yt_title.txt (English words people search plus the joke, ends with #Shorts), yt_description.txt, NO_YOUTUBE.txt (copy the last one). Copy the shape of the newest folder: links with utm_source per platform, at most 5 hashtags, Bhubaneswar among them.
-Shortcut for the Yajman folder: `tools/queue.py` (see its first line).
+Shortcut for the Yajman folder: `tools/make_queue.py` (see its first line).
 Dadi folder: video.mp4, caption.txt, yt_title.txt, yt_description.txt. No line about AI in the description.
 Under 95 MB per file. Commit, push, then check that the raw link answers 200.

@@ -27,7 +27,7 @@ def make(cfg):
             d=LN*wt/tot; fr=round((s+d)*30)-round(s*30); s+=d; o=f"w/s{n}.mp4"; n+=1; seg.append(o)
             enc="-an -c:v libx264 -crf 16 -preset veryfast -pix_fmt yuv420p -r 30".split()
             if src.endswith("png"): run(["-loop",1,"-framerate",30,"-i",src,"-vf",f"scale=2160:3840:force_original_aspect_ratio=increase,crop=2160:3840,zoompan=z='1.34+.10*on/{fr}':x='(iw-iw/zoom)*{x}':y='(ih-ih/zoom)*{y}':d=1:s={W}x{H}:fps=30,setsar=1","-frames:v",fr,*enc,o])
-            else: run(["-ss",x,"-t",y-x,"-i",src,"-vf",f"setpts=(PTS-STARTPTS)*{fr/30/(y-x)},{vf}{'minterpolate=fps=30:mi_mode=blend,' if fr/30/(y-x)>1.25 else 'fps=30,'}scale={W}:{H}:force_original_aspect_ratio=increase:flags=lanczos,crop={W}:{H},setsar=1,tpad=stop_mode=clone:stop_duration=1","-frames:v",fr,*enc,o]); print(o,round(fr/30/(y-x),2))
+            else: run(["-ss",x,"-t",y-x,"-i",src,"-vf",f"setpts=(PTS-STARTPTS)*{fr/30/(y-x)},{vf}fps=30,scale={W}:{H}:force_original_aspect_ratio=increase:flags=lanczos,crop={W}:{H},setsar=1,tpad=stop_mode=clone:stop_duration=1","-frames:v",fr,*enc,o]); print(o,round(fr/30/(y-x),2))
     open("w/l.txt","w").write("".join(f"file '{os.path.abspath(o)}'\n" for o in seg)); run(["-f","concat","-safe",0,"-i","w/l.txt","-c","copy","w/v.mp4"])
     ov=[(x,s,e) for s,e,x in ev]; L=[]
     with PW() as p:

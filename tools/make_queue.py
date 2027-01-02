@@ -1,4 +1,4 @@
-"""queue.py <date> <reel.mp4> <text.json>   text.json: {"body": "...", "tags": "#Bhubaneswar ...", "yt_title": "..."}  Writes the whole Yajman queue folder."""
+"""make_queue.py <date> <reel.mp4> <text.json>   text.json: {"body": "...", "tags": "#Bhubaneswar ...", "yt_title": "..."}  Writes the whole Yajman queue folder."""
 import sys,json,os,shutil
 d,f,t=sys.argv[1:]; t=json.load(open(t)); R=os.path.dirname(os.path.dirname(os.path.abspath(__file__))); q=f"{R}/queue/{d}/"; os.makedirs(q,exist_ok=True); shutil.copy(f,q+"video_voice.mp4")
 u="https://play.google.com/store/apps/details?id=in.yajmanpooja.app&referrer=utm_source%3D{}%26utm_medium%3Dorganic"; b=t["body"].strip()+"\n"; g="\n"+t["tags"]; w=lambda n,s:open(q+n,"w").write(s)
