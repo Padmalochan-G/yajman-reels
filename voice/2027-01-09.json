@@ -1,0 +1,48 @@
+{
+ "channel": "yajman",
+ "P": [
+  [
+   0.0,
+   1.6,
+   "ପଣ୍ଡିତଙ୍କ|phone number ମିଳିଲା!"
+  ],
+  [
+   2.0,
+   3.66,
+   "ଦଶ ବର୍ଷ ତଳର|diary ରୁ! 📒"
+  ],
+  [
+   4.28,
+   4.54,
+   "Hello!"
+  ],
+  [
+   4.8,
+   5.18,
+   "ପଣ୍ଡିତେ?"
+  ],
+  [
+   5.82,
+   7.78,
+   "ନାଇଁ ଆଜ୍ଞା|ଏଇଟା ବିରିୟାନି ଦୋକାନ! 🤣"
+  ],
+  [
+   8.58,
+   10.74,
+   "ପଣ୍ଡିତେ, ଲୋକ|ଆପଣଙ୍କୁ ଖୋଜୁଛନ୍ତି!"
+  ],
+  [
+   11.16,
+   13.72,
+   "Yajman Pooja App ରେ|ଆଜି ହିଁ|register କରନ୍ତୁ"
+  ]
+ ],
+ "S": {},
+ "scene_ideas": {
+  "0": "husband finds a dusty old diary in a trunk, blows the dust off, cheers",
+  "2": "he phones proudly (plain dark phone), then his face freezes; split idea: a cheerful cook with a huge steaming biryani pot answers the phone",
+  "5": "a friendly priest sits alone at home while neighbours in the lane look for him with diaries in hand",
+  "6": "priest smiles at his phone, thumbs up"
+ },
+ "strip": 6
+}

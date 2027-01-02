@@ -1,0 +1,58 @@
+{
+ "channel": "yajman",
+ "P": [
+  [
+   0.0,
+   0.34,
+   "ପଣ୍ଡିତେ"
+  ],
+  [
+   0.72,
+   1.32,
+   "ଦକ୍ଷିଣା କେତେ?"
+  ],
+  [
+   2.24,
+   3.36,
+   "ଆପଣଙ୍କ ଇଚ୍ଛା! 😇"
+  ],
+  [
+   4.32,
+   5.96,
+   "ତିନି ଘଣ୍ଟା ପୂଜା ପରେ|ମିଳିଲା..."
+  ],
+  [
+   6.66,
+   7.58,
+   "ଏଗାର ଟଙ୍କା! 😭"
+  ],
+  [
+   8.58,
+   10.16,
+   "App ରେ ନିଜ fees|ନିଜେ ଲେଖନ୍ତୁ"
+  ],
+  [
+   10.54,
+   11.8,
+   "ଯଜମାନ ଆଗରୁ|ଦେଖିପାରିବେ"
+  ],
+  [
+   12.22,
+   12.56,
+   "ପଣ୍ଡିତେ"
+  ],
+  [
+   12.86,
+   14.74,
+   "Yajman Pooja App ରେ|register କରନ୍ତୁ"
+  ]
+ ],
+ "S": {},
+ "scene_ideas": {
+  "0": "father politely asks, priest waves his hands modestly",
+  "3": "tired priest after a long puja; the father proudly puts one single coin in his palm; priest stares at it with huge eyes (no readable money)",
+  "5": "priest at home types on a plain dark phone, nods",
+  "7": "priest and family greet each other happily with folded hands"
+ },
+ "strip": 8
+}

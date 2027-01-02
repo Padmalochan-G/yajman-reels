@@ -20,8 +20,14 @@ Read the last 7 days: Instagram views, reach, skip rate, average watch, shares, 
 - Say "platform fee", never "commission". No promise of income or bookings, no new offer, prize, price or date. Only true app facts: pincode search, choosing poojari, pooja, date and time; poojari registration with Gmail check, poojas and fees; 0% platform fee on a poojari's first 10 bookings. Respect for the gods and for poojaris.
 - Voice lines: short phrases with " ... " between them, each phrase about 1 s, natural spoken Odia or Hindi.
 
-## 3. Voice (Google AI Studio, built-in browser on the owner's computer)
-https://aistudio.google.com/generate-speech . Choose the voice with the Speaker button (search, click the result, close the panel, check that the button shows the right name). Put the text in "Speech block text" with form_input, press Run, wait about 25 s. Never press Download: nothing may be saved on his computer. Take the audio with `tools/grab_voice.js` and `tools/grab_voice.py` (see the notes inside). Make the voices for several reels in one go. Save each as mp3 in `voice/YYYY-MM-DD.mp3` here, or `episodes/NNN-name/voice/` in the Dadi repo. Unused voices there are stock: use them first.
+## 3. Voice: use the stock first
+Ready voices wait in the repos, each with captions already matched to the voice (`P`) and scene ideas per phrase number (`scene_ideas`). Turn the mp3 into full.wav with ffmpeg (24 kHz, mono), copy the json as spec.json, make footage for the scene ideas and fill `S`. Do not change the captions: they say what the voice says.
+- Yajman: `voice/YYYY-MM-DD.mp3` + `.json` (the date is the day it is for; 13 and 14 January are Makar Sankranti and must stay on their day).
+- Koili Dadi: `episodes/NNN-name/voice/gacrux.mp3` + `spec.json`. Episode 4 is for 7 January, 5 for 9, 6 for 11, 7 for 13 January.
+Checked stories: 4 Bedi Hanuman, 5 Dasia and the coconut, 6 Salabega and the chariot, 7 Manika and the curd.
+
+### Making new voices (only when the owner's computer and its Claude app are open)
+https://aistudio.google.com/generate-speech in the built-in browser. Create new dialog, choose the voice with the Speaker button (search, click the result, close the panel, check the name on the button), fill "Speech block text" with form_input, press Run. Never press Download: nothing may be saved on his computer. Take the audio with `tools/grab_voice.js` + `tools/grab_voice.py` (notes inside): one call per voice. Make a week of voices in one go and store them with captions as above.
 `tools/seg.py full.wav` prints start-end of every phrase.
 
 ## 4. Footage (Canva create-video)

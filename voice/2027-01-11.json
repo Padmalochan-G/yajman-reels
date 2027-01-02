@@ -1,0 +1,53 @@
+{
+ "channel": "yajman",
+ "P": [
+  [
+   0.04,
+   0.84,
+   "ସକାଳ ପାଞ୍ଚଟା! 😴"
+  ],
+  [
+   1.52,
+   3.4,
+   "ସ୍ୱାମୀ scooter ନେଇ|Old Town ବୁଲୁଛନ୍ତି!"
+  ],
+  [
+   3.88,
+   5.0,
+   "ମନ୍ଦିର ପରେ ମନ୍ଦିର"
+  ],
+  [
+   5.28,
+   6.02,
+   "ପଣ୍ଡିତ ନାହାନ୍ତି! 😩"
+  ],
+  [
+   6.52,
+   8.46,
+   "ସ୍ତ୍ରୀ ଘରେ ବସି|ଚା ପିଉ ପିଉ ☕"
+  ],
+  [
+   8.84,
+   10.02,
+   "କାଲିର ପୂଜା|book କରିଦେଲେ! 😎"
+  ],
+  [
+   10.58,
+   11.68,
+   "Yajman Pooja App ରେ"
+  ],
+  [
+   12.42,
+   13.98,
+   "ଆପଣଙ୍କ ଘରେ|କିଏ ବେଶୀ smart? 😄"
+  ]
+ ],
+ "S": {},
+ "scene_ideas": {
+  "0": "sleepy husband in a helmet rides a scooter past old carved stone temples at dawn",
+  "2": "he looks into an empty temple courtyard, a dog yawns at him",
+  "4": "wife relaxed on a sofa with tea, taps a plain dark phone and smiles",
+  "7": "husband comes home exhausted, wife shows him the phone and laughs"
+ },
+ "strip": 6
+}
