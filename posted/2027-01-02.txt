@@ -1,0 +1,5 @@
+queue video (video_voice.mp4) used
+instagram: ok 18113904461247864
+facebook reel: ok video 1012015231687572, post 1269913342875712_122139254295454553
+threads: failed (account needs sign in again at Windsor; nothing was posted)
+youtube: skipped (NO_YOUTUBE.txt)
