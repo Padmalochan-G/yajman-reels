@@ -36,5 +36,6 @@ Keep the printed speed factor between 0.7 and 1.5. Look at chk.png: captions rea
 
 ## 6. Queue
 Yajman folder: video_voice.mp4, caption.txt (Instagram), caption_facebook.txt, caption_threads.txt (under 500 characters), yt_title.txt (English words people search plus the joke, ends with #Shorts), yt_description.txt, NO_YOUTUBE.txt (copy the last one). Copy the shape of the newest folder: links with utm_source per platform, at most 5 hashtags, Bhubaneswar among them.
+Shortcut for the Yajman folder: `tools/queue.py` (see its first line).
 Dadi folder: video.mp4, caption.txt, yt_title.txt, yt_description.txt. No line about AI in the description.
 Under 95 MB per file. Commit, push, then check that the raw link answers 200.
